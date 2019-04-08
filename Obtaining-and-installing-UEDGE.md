@@ -5,7 +5,7 @@
 2. pip install mppl
 3. pip install uedge
 
-### Using git clone
-1  git clone https://github.com/LLNL/uedge
+### Using git clone:
+1.  git clone https://github.com/LLNL/uedge
 2. python setup.py build
 3. python setup.py install
