@@ -1,4 +1,4 @@
-## Note: tested only using Anaconda for Python 2.7
+### Note: tested so far only using Anaconda for Python 2.7
 
 ### With pip:
 1. pip install forthon
