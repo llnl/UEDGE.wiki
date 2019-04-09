@@ -7,5 +7,6 @@
 
 ### Using git clone:
 1.  git clone https://github.com/LLNL/uedge
-2. python setup.py build
-3. python setup.py install
+2.  cd uedge
+3. python setup.py build
+4. python setup.py install
