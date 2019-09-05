@@ -20,4 +20,5 @@ Note 2: If you cannot write in the Python installation directory then add "--use
 4. python setup.py install
 
 Note 3: If you cannot write in the Python installation directory then add "--user" at the end of the installation command <br>
-Note 4: To update your installation you may have first to remove manually all uedge* files in  <br>
+Note 4: To update your installation you may have first to remove manually your old local installation, e.g.,
+~/.local/lib/python2.7/site-packages/uedge*.egg <br>
