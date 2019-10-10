@@ -1,6 +1,6 @@
 # This is a collection of notes on performing various tasks in UEDGE.
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Performing various tasks in UEDGE</summary>
   
   ## Heading
   1. A numbered
