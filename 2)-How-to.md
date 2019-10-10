@@ -1,4 +1,4 @@
-# This is a collection of notes on performing various tasks in UEDGE.
+# Below is a collection of notes
 <details>
   <summary>Performing various tasks in UEDGE</summary>
   
