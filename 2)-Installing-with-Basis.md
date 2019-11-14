@@ -16,7 +16,7 @@ On Singe,
 * dsys load
 
 
-To make a static version on Grendel or Singe,
+To make a static version on Grendel (not possible on Singe),
  
 * dsys clean
 * dsys config –g std/linux_mds_static
