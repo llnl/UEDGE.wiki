@@ -2,23 +2,23 @@ On those machines where Basis is installed (e.g., Singe and Grendel at LLNL) one
 
 On Grendel,
 
-dsys clean
-dsys config –g std/linux_grendel
-dsys build
-dsys load
+* dsys clean
+* dsys config –g std/linux_grendel
+* dsys build
+* dsys load
 
 
 On Singe,
 
-dsys clean
-dsys config –g std/linux_singe
-dsys build
-dsys load
+* dsys clean
+* dsys config –g std/linux_singe
+* dsys build
+* dsys load
 
 
 To make a static version on Grendel or Singe,
  
-dsys clean
-dsys config –g std/linux_mds_static
-dsys build
-dsys load
+* dsys clean
+* dsys config –g std/linux_mds_static
+* dsys build
+* dsys load
