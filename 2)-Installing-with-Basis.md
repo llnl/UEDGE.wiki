@@ -7,12 +7,4 @@ On Grendel,
 * dsys build
 * dsys load
 
-The flag -g for debug version, -o for optimized version. On Singe, use linux_singe instead of linux_grendel.
-
-
-To make a static version on Grendel (not possible on Singe),
- 
-* dsys clean
-* dsys config –g std/linux_mds_static
-* dsys build
-* dsys load
+The flag -g for debug version, -o for optimized version. On Singe, use linux_singe instead of linux_grendel. To make a static version on Grendel (not possible on Singe), use linux_mds_static.
