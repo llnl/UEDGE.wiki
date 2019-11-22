@@ -2,6 +2,7 @@ On those machines where Basis is installed (e.g., Singe and Grendel at LLNL) one
 
 On Grendel,
 
+* cd uedge/builder
 * dsys clean
 * dsys config –g std/linux_grendel
 * dsys build
