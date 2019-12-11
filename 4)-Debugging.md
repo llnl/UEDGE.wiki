@@ -8,3 +8,9 @@ If haven't done so, recompile with the debug flag -g in Makefile.Forthon. Next, 
 
 
 With TotalView:
+
+* start TotalView
+* start a new Program Session
+* In File Name put your Python executable, e.g., /usr/local/anaconda/bin/python
+* In Arguments put your upper level script, e.g., runcase.py
+* Press LOAD SESSION button
