@@ -7,8 +7,8 @@
 
   3. [calculate photon radiation power on material surfaces](https://github.com/LLNL/UEDGE/blob/master/wikidocs/photon_power.html)
 
-  3. [calculate photon radiation power on material surfaces](https://github.com/LLNL/UEDGE/blob/master/wikidocs/photon_power.html)
+  3. [restart a solution](https://github.com/LLNL/UEDGE/blob/master/wikidocs/restart_solution.html)
 
-  3. [calculate photon radiation power on material surfaces](https://github.com/LLNL/UEDGE/blob/master/wikidocs/photon_power.html)
+  3. [resize a grid](https://github.com/LLNL/UEDGE/blob/master/wikidocs/resize_grid.html)
 
 </details>
