@@ -13,4 +13,6 @@
 
   6. [turn on drifts](https://github.com/LLNL/UEDGE/blob/master/wikidocs/turn_on_drifts.html)
 
+  7. [set target plate geometry](https://github.com/LLNL/UEDGE/blob/master/wikidocs/set_target_plates.html)
+
 </details>
