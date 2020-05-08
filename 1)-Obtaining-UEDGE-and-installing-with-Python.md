@@ -3,7 +3,7 @@
 2. pip install mppl
 3. pip install uedge
 
-Note: If you cannot write in the Python installation directory then add "--user" at the end of each pip command line <br>
+Note: If you cannot write in the Python installation directory then add "--user" at the end of each install command line <br>
 
 ### Using git clone:
 1.  git clone https://github.com/LLNL/uedge
