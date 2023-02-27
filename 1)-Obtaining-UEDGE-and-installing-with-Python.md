@@ -26,9 +26,9 @@ Note: To update your installation you may have first to remove manually your old
 
 ### Installing on a Mac (tested on OS BigSur and Monterey):
 1. 
-    a. Install Python3 using the graphical installer downloaded from anaconda.com
-    b. Add mppl and Forthon packages in the new Python, using "pip install"
-    c. Add the new Python in front of the path (in .bash_profile), _export PATH="/Users/<username>/local/anaconda3new/anaconda3/bin:$PATH"_
+   1.  a. Install Python3 using the graphical installer downloaded from anaconda.com
+   1.     b. Add mppl and Forthon packages in the new Python, using "pip install"
+   1.     c. Add the new Python in front of the path (in .bash_profile), _export PATH="/Users/<username>/local/anaconda3new/anaconda3/bin:$PATH"_
 
 2.
     a. Download the 10.10 SDK “MacOSX10.10.sdk.tar.xz” from this website: _https://github.com/phracker/MacOSX-SDKs/releases_
