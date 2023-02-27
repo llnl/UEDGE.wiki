@@ -30,7 +30,7 @@ Note: To update your installation you may have first to remove manually your old
 
     b. Install mppl and Forthon packages in the new Python, using "pip install"
 
-    c. Add the new Python in front of the path (in .bash_profile), e.g., _export PATH="/Users/<username>/local/anaconda3new/anaconda3/bin:$PATH"_
+    c. Add the new Python in front of the path (in .bash_profile), e.g., _export PATH="/Users/username/local/anaconda3new/anaconda3/bin:$PATH"_
 
 2.
     a.  Download the 10.10 SDK “MacOSX10.10.sdk.tar.xz” from this website: _https://github.com/phracker/MacOSX-SDKs/releases_
@@ -39,5 +39,5 @@ Note: To update your installation you may have first to remove manually your old
 
     c.  Untar the files in MaxOSX10.10.sdk.tar into the directory in (b.)
 
-    d.  Redefine SDKROOT (in .bash_profile): _export SDKROOT=/Users/<username>/opt/MacOSX10.10.sdk_
+    d.  Redefine SDKROOT (in .bash_profile): _export SDKROOT=/Users/username/opt/MacOSX10.10.sdk_
 
