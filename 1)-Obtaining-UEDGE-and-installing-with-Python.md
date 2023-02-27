@@ -24,18 +24,18 @@ Note: To update your installation you may have first to remove manually your old
 ~/.local/lib/python2.7/site-packages/uedge*.egg <br>
 
 
-### Installing on a Mac (tested on OS BigSur and Monterey):
+### Installing on a Mac (tested on BigSur and Monterey):
 1. 
     a. Install Python3 using the graphical installer downloaded from anaconda.com
 
-    b. Add mppl and Forthon packages in the new Python, using "pip install"
+    b. Install mppl and Forthon packages in the new Python, using "pip install"
 
-    c. Add the new Python in front of the path (in .bash_profile), _export PATH="/Users/<username>/local/anaconda3new/anaconda3/bin:$PATH"_
+    c. Add the new Python in front of the path (in .bash_profile), e.g., _export PATH="/Users/<username>/local/anaconda3new/anaconda3/bin:$PATH"_
 
 2.
     a.  Download the 10.10 SDK “MacOSX10.10.sdk.tar.xz” from this website: _https://github.com/phracker/MacOSX-SDKs/releases_
 
-    b.  Create the directory ~/opt/MacOSX10.10.sdk if it doesn’t exist or clean out if it does
+    b.  Create the directory ~/opt/MacOSX10.10.sdk if it doesn’t exist, or clean out if it does
 
     c.  Untar the files in MaxOSX10.10.sdk.tar into the directory in (b.)
 
