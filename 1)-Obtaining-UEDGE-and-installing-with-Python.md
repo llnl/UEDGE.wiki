@@ -32,6 +32,10 @@ Note: To update your installation you may have first to remove manually your old
 
 2.
     a. Download the 10.10 SDK “MacOSX10.10.sdk.tar.xz” from this website: _https://github.com/phracker/MacOSX-SDKs/releases_
+
     b.  Create the directory ~/opt/MacOSX10.10.sdk if it doesn’t exist or clean out if it does
+
     c.  Untar the files in MaxOSX10.10.sdk.tar into the directory in (b.)
+
     d.  Redefine SDKROOT, put in .bash_profile a line like this, _export SDKROOT=/Users/<username>/opt/MacOSX10.10.sdk_
+
