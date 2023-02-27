@@ -43,4 +43,5 @@ Note: To update your installation you may have first to remove manually your old
 
 3.
     a. python setup.py build
-    b. python setup.py install
+
+    b. python setup.py install [--user]
