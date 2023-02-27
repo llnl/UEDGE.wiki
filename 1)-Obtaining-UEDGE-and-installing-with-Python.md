@@ -41,3 +41,6 @@ Note: To update your installation you may have first to remove manually your old
 
     d.  Redefine SDKROOT (in .bash_profile): _export SDKROOT=/Users/username/opt/MacOSX10.10.sdk_
 
+3.
+    a. python setup.py build
+    b. python setup.py install
